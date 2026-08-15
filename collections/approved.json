@@ -1,0 +1,44 @@
+{
+  "example": {
+    "name": "Replace me",
+    "nft": "0x0000000000000000000000000000000000000000",
+    "enabled": false,
+    "mintMethod": "seadrop",
+    "seaDrop": "0x00005EA00Ac477B1030CE78506496e8C2dE24bf5",
+    "feeRecipient": "0x0000000000000000000000000000000000000000",
+    "mintPriceWei": "0"
+  },
+  "kuroki-mancers": {
+    "name": "KUROKI MANCERS",
+    "nft": "0xF55789E0bbAA743C8F140b5AEC19Ad749fCaa12a",
+    "enabled": true,
+    "mintMethod": "seadrop",
+    "seaDrop": "0x00005EA00Ac477B1030CE78506496e8C2dE24bf5",
+    "feeRecipient": "0x0000a26b00c1F0DF003000390027140000fAa719",
+    "mintPriceWei": "15000000000000",
+    "publicStart": "2026-08-14T17:55:48.000Z",
+    "publicEnd": "2026-08-15T17:55:48.000Z"
+  },
+  "blobpeperh": {
+    "name": "BlobPepeRH",
+    "nft": "0x580eeb401526353488fEa9b9a1F6b83e8d62966a",
+    "enabled": true,
+    "mintMethod": "seadrop",
+    "seaDrop": "0x00005EA00Ac477B1030CE78506496e8C2dE24bf5",
+    "feeRecipient": "0x0000a26b00c1F0DF003000390027140000fAa719",
+    "mintPriceWei": "540000000000000",
+    "publicStart": "2026-08-14T23:00:00.000Z",
+    "publicEnd": "2026-08-24T23:00:00.000Z"
+  },
+  "fa-fa-pepe": {
+    "name": "fa fa pepe",
+    "nft": "0x5a20e2beAf9a20049E33afFeEA828A20c144b81d",
+    "enabled": true,
+    "mintMethod": "seadrop",
+    "seaDrop": "0x00005EA00Ac477B1030CE78506496e8C2dE24bf5",
+    "feeRecipient": "0x0000a26b00c1F0DF003000390027140000fAa719",
+    "mintPriceWei": "0",
+    "publicStart": "2026-08-14T21:43:29.000Z",
+    "publicEnd": "2026-08-14T22:13:29.000Z"
+  }
+}
