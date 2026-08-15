@@ -17,10 +17,6 @@ Never commit `.env` or expose real private keys.
 
 ## Commands
 
-Approve a collection:
-
-```powershell
-npm run approve -- 0xNFT_CONTRACT
 ```
 
 Select 2 wallets and 3 NFTs per wallet:
